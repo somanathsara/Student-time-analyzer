@@ -1,5 +1,4 @@
 import sys
-
 import pandas as pd
 
 LOG_FILE = "student_log.csv"
